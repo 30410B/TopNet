@@ -12,7 +12,7 @@ def calculate_metrics(pred, true):
     accuracy = (tp + tn) / (tp + fp + fn + tn)
     precision = tp / (tp + fp) if (tp + fp) != 0 else 0
     recall = tp / (tp + fn) if (tp + fn) != 0 else 0
-    dice = (2 * tp) / (2 * tp + fp + fn) if (2 * tp + fp + fn) != 0 else 0  # 新增 Dice 计算
+    dice = (2 * tp) / (2 * tp + fp + fn) if (2 * tp + fp + fn) != 0 else 0  
     iou = np.sum(np.logical_and(pred, true)) / np.sum(np.logical_or(pred, true)) if np.sum(np.logical_or(pred, true)) != 0 else 0
 
 
@@ -92,5 +92,6 @@ print(f'Mean Dice: {mean_dice:.4f}')
 print(f'Mean IoU: {mean_iou:.4f}')
 print(f'Mean f1: {mean_f1:.4f}')
 print(f'Mean spc: {mean_spc:.4f}')
+
 
 
