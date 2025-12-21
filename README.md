@@ -7,3 +7,4 @@ nnUNetv2_predict -i (your input foler) -o (output folder) -c 2d -f 0 -d (task id
 
 ```
 
+The quantitative results can obtain by running code calmetrics.py.
