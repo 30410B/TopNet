@@ -4,7 +4,6 @@ Our code is based on [nnU-Net](https://github.com/MIC-DKFZ/nnUNet). Please refer
 
 ```
 nnUNetv2_predict -i (your input foler) -o (output folder) -c 2d -f 0 -d (task id)
-
 ```
-
+To visualization of predicted results, please running code generatecolor.py.
 The quantitative results can obtain by running code calmetrics.py.
